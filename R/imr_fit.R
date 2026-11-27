@@ -190,7 +190,7 @@ imr_fit <- function(
     Ur = if (model$low_rank_component && model$row_similarity) data$similarity_row$U else NULL,
     dr = if (model$low_rank_component && model$row_similarity) data$similarity_row$d else NULL,
     Uc = if (model$low_rank_component && model$col_similarity) data$similarity_col$U else NULL,
-    dc = if (model$low_rank_component && model$col_covariates) data$similarity_col$d else NULL,
+    dc = if (model$low_rank_component && model$col_similarity) data$similarity_col$d else NULL,
     row_intercept = model$row_intercept,
     col_intercept = model$col_intercept,
     shared_beta = model$shared_beta,
